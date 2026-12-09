@@ -8,5 +8,6 @@ endpoints:
   health: GET /health
   generate: POST /v1/generate
   usage: GET /v1/usage/{tenant_id}
-  checkout: POST /v1/billing/checkout
+  checkout: POST /v1/billing/checkout/{tenant_id}
+
   webhook: POST /webhooks/stripe
